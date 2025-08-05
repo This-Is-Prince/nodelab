@@ -1,0 +1,13 @@
+{
+  "name": "hyperpromise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["hyper", "promises"],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
