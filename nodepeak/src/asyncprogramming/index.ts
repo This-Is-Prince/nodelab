@@ -116,7 +116,18 @@ async function runEventEmitter(run: boolean) {
     })
 }
 
-runTimeout(false);
-runInterval(false);
-runImmediate(false);
-runEventEmitter(true);
+
+function Start(run: boolean) {
+    if (!run) {
+        return;
+    }
+
+    runTimeout(false);
+    runInterval(false);
+    runImmediate(false);
+    runEventEmitter(true);
+}
+
+export {
+    Start
+};
