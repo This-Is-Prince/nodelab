@@ -1,6 +1,6 @@
 {
   "name": "nodepeak",
-  "type": "module",
+  "type": "commonjs",
   "main": "dist/index.js",
   "version": "1.0.0",
   "description": "",
